@@ -28,5 +28,5 @@ INSERT INTO employees_prc (employeeid, name, age, salary, previousyearsalary, de
 (5, 'David', 31, 58000.00, 51300.00, 'Sales');
 
 SELECT 
-	AVG(salary) AS average_salary
+	ROUND(AVG(salary), 2)AS average_salary
 FROM employees_prc;
