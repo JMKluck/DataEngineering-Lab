@@ -64,3 +64,6 @@ if user_id == 3:
     print("\nValidation successful: Correct user retrieved.")
 else:
     print("\nValidation failed: Incorrect user retrieved.")
+
+# See results 
+# https://jsonplaceholder.typicode.com/users/3?utm_source=chatgpt.com
