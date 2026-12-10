@@ -34,3 +34,5 @@ if len(users) == 10:
     print("Validation successful: All 10 users retrieved.")
 else:
     print("Validation failed: Unexpected record count.")
+
+# See results in a web browser: https://jsonplaceholder.typicode.com/users
