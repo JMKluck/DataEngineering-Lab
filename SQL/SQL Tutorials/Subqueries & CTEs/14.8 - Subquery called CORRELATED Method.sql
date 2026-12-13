@@ -35,6 +35,9 @@ INSERT INTO orders VALUES
 -- 104 			2			500.00
 
 -- PostgreSQL Solution:
+-- Note: This is a correlated subquery because the inner query depends on 
+-- 	     the outer query (o1.customer_id) and runs for each row of the outer query.
+--       Only Table can use o1.customer_id   and   o2.customer_id
 SELECT
 	o1.order_id,
    	o1.customer_id,
@@ -45,3 +48,4 @@ WHERE o1.order_amount >
 		FROM orders o2
 		WHERE o2.customer_id = o1.customer_id
 	); 
+
